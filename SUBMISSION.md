@@ -1,9 +1,9 @@
 # Submission Header: Problem 3 – Adversarial Market-Making Agent
 
-Candidate Name: [Placeholder — legal name not confirmed]
-Institution & Roll Identifier: [Placeholder — not confirmed]
-GitHub Repository Link: [Final repository URL — not supplied]
-Target Commit Hash: [Placeholder — no commit created]
+Candidate Name: Nishant
+Institution & Roll Identifier: VIT-AP University 23BCE9145
+GitHub Repository Link: https://github.com/Nishant9470/adversarial-market-making-agent
+Target Commit Hash:
 
 ## 1. Problem Definition
 
