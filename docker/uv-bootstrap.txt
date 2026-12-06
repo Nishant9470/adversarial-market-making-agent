@@ -1,0 +1,4 @@
+# Hashes are copied from uv.lock for Linux arm64 and x86_64 wheels.
+uv==0.6.14 \
+    --hash=sha256:11779beb3bd1f92814bc8d8cd350d5228e8f9198cca2f52138b53030a4061d93 \
+    --hash=sha256:36aaeb00a70a10f748e16c7a1fc410862e2ba905806e7e9dfbc3e64596309404

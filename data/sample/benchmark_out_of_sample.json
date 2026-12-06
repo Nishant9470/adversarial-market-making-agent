@@ -1,0 +1,53 @@
+{
+  "scenario": "adversarial",
+  "results": [
+    {
+      "strategy": "fixed_spread",
+      "samples": 5,
+      "mean_net_pnl": "7128.24996",
+      "median_net_pnl": "7929.6792",
+      "min_net_pnl": "4509.5062",
+      "max_net_pnl": "9004.6350",
+      "std_net_pnl": "1625.333697419256240530717368",
+      "mean_max_drawdown": "828.33084",
+      "mean_order_fill_rate": 0.33402008951121864,
+      "mean_quantity_fill_rate": 0.45710042419705443,
+      "mean_trade_count": 216,
+      "mean_adverse_selection_cost": "2734.6",
+      "seconds": 0.1785625420161523,
+      "events_per_second": 29878.674809065516
+    },
+    {
+      "strategy": "inventory_aware",
+      "samples": 5,
+      "mean_net_pnl": "7329.94048",
+      "median_net_pnl": "8049.0650",
+      "min_net_pnl": "4450.4492",
+      "max_net_pnl": "9160.3994",
+      "std_net_pnl": "1809.761689064460663637090845",
+      "mean_max_drawdown": "826.93264",
+      "mean_order_fill_rate": 0.3402766312738311,
+      "mean_quantity_fill_rate": 0.4643343052939772,
+      "mean_trade_count": 220.6,
+      "mean_adverse_selection_cost": "2800.2",
+      "seconds": 0.1805282499990426,
+      "events_per_second": 29405.531660296954
+    },
+    {
+      "strategy": "toxicity_aware",
+      "samples": 5,
+      "mean_net_pnl": "7802.76416",
+      "median_net_pnl": "7824.6870",
+      "min_net_pnl": "5340.1468",
+      "max_net_pnl": "9943.2782",
+      "std_net_pnl": "1476.282038604593468485480123",
+      "mean_max_drawdown": "674.07112",
+      "mean_order_fill_rate": 0.5427287654873861,
+      "mean_quantity_fill_rate": 0.560679746885278,
+      "mean_trade_count": 196.2,
+      "mean_adverse_selection_cost": "1493.2",
+      "seconds": 0.17601058399304748,
+      "events_per_second": 30221.26465564292
+    }
+  ]
+}

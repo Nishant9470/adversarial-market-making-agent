@@ -1,0 +1,12 @@
+[
+  {"id":"m-000","timestamp":0,"kind":"market","payload":[0]},
+  {"id":"q-000","timestamp":0,"kind":"quote","payload":[]},
+  {"id":"t-001","timestamp":1,"kind":"take","payload":[1,2]},
+  {"id":"m-002","timestamp":2,"kind":"market","payload":[1]},
+  {"id":"q-003","timestamp":3,"kind":"quote","payload":[]},
+  {"id":"t-004","timestamp":4,"kind":"take","payload":[-1,3]},
+  {"id":"m-005","timestamp":5,"kind":"market","payload":[-1]},
+  {"id":"q-006","timestamp":6,"kind":"quote","payload":[]},
+  {"id":"t-007","timestamp":7,"kind":"take","payload":[1,1]},
+  {"id":"m-008","timestamp":8,"kind":"market","payload":[2]}
+]
